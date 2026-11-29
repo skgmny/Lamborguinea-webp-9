@@ -64,8 +64,8 @@ const models = [
         slogan: "URUS AT ITS PEAK",
         mainCarId: "urus-se-performante",
         series: [
-            { id: "urus-se-performante", name: "URUS SE PERFORMANTE", image: "images/urus/9_urus1.png" },
-            { id: "urus-se", name: "URUS SE", image: "images/urus/9_urus2.png" }
+            { id: "urus-se-performante", name: "URUS SE PERFORMANTE", image: "images/urus/9_hero_performante.png" },
+            { id: "urus-se", name: "URUS SE", image: "images/urus/9_hero.png" }
         ]
     }
 ];

@@ -249,7 +249,7 @@
     font-size: clamp(30px, 4vw, 52px);
     font-weight: 400;
     color: #444444;
-    margin-bottom: 10px;
+    margin-bottom: 30px;
     padding: 0;
     letter-spacing: 1px;
 }
