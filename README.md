@@ -35,10 +35,7 @@ HTML, CSS, JavaScript를 활용한 **4인 팀 프론트엔드 프로젝트**입�
 - 외장 색상을 저장한 **커스터마이징 차량**
 - 최대 3대까지 표시되는 **최근 본 차량**
 - **시승·구매 상담 문의 내역**
-
 각 항목을 확인하고 필요 없는 기록을 삭제할 수 있습니다. 저장된 데이터는 같은 브라우저의 `localStorage`를 사용하므로 페이지 이동이나 새로고침 이후에도 유지됩니다.
-
-> **참고:** 문의 기능은 학습용 프론트엔드 시연 기능입니다. 실제 상담 예약이나 서버 전송은 이루어지지 않으며 입력 정보는 사용자의 브라우저에만 저장됩니다. 실제 개인정보를 입력하지 않는 것을 권장합니다.
 
 ## 🛠 기술 스택
 
@@ -66,51 +63,6 @@ HTML, CSS, JavaScript를 활용한 **4인 팀 프론트엔드 프로젝트**입�
 
 `localStorage`에 선택 모델 및 사용자의 활동 기록을 저장해 페이지 간 경험을 연결했습니다. 별도 회원가입이나 서버 데이터베이스 없이 MY GARAGE 기능을 시연할 수 있습니다.
 
-## 📂 프로젝트 구조
-
-```text
-Lamborguinea-webp-9/
-├── 9_Lamborguinea_main.html         # 메인 페이지
-├── 9_Lamborguinea_about.html        # 브랜드 소개
-├── 9_Lamborguinea_models.html       # 모델 목록
-├── 9_Lamborguinea_details.html      # 모델 상세
-├── 9_Lamborguinea_customize.html    # 커스터마이징 모델 선택
-├── 9_Lamborguinea_configure.html    # 외장 색상 설정
-├── 9_Lamborguinea_mygarage.html     # MY GARAGE
-├── 9_Lamborguinea_cars.json         # 공통 차량 데이터
-├── 9_Lamborguinea_common.css        # 공통 스타일
-├── 9_Lamborguinea_*.css             # 페이지별 스타일
-├── 9_Lamborguinea_*.js              # 페이지별 동작
-└── images/                          # 이미지 리소스
-```
-
-## 🚀 실행 방법
-
-1. 저장소를 클론합니다.
-
-```bash
-git clone https://github.com/skgmny/Lamborguinea-webp-9.git
-cd Lamborguinea-webp-9
-```
-
-2. VS Code의 **Live Server** 또는 다른 로컬 HTTP 서버를 실행합니다. 차량 데이터가 `fetch()`로 로드되므로 HTML 파일을 `file://` 경로로 직접 여는 방식은 권장하지 않습니다.
-
-3. 브라우저에서 `9_Lamborguinea_main.html`에 접속합니다.
-
-예를 들어 Python이 설치되어 있다면 다음과 같이 실행할 수 있습니다.
-
-```bash
-python -m http.server 8000
-```
-
-이후 `http://localhost:8000/9_Lamborguinea_main.html`에 접속합니다.
-
-## 👥 Team 9
-
-**김사랑 · 김윤하 · 조민체 · 최석인**
-
-4인 팀으로 기획 및 프론트엔드 웹사이트 제작을 진행했습니다.
-
 ## 📌 프로젝트 정보
 
 - **유형:** 프론트엔드 웹 개발 팀 프로젝트
@@ -122,4 +74,4 @@ python -m http.server 8000
 
 ### Disclaimer
 
-본 프로젝트는 **교육용·비상업적 웹사이트**로, Automobili Lamborghini의 공식 웹사이트가 아닙니다. 차량 관련 이미지 및 정보는 [Automobili Lamborghini](https://www.lamborghini.com/)를 참고했습니다. 상표 및 이미지에 대한 권리는 각 권리자에게 있습니다.
+본 프로젝트는 **교육용·비상업적 웹사이트**로, 차량 관련 이미지 및 정보는 [Automobili Lamborghini](https://www.lamborghini.com/)를 참고했습니다. 상표 및 이미지에 대한 권리는 각 권리자에게 있습니다.
